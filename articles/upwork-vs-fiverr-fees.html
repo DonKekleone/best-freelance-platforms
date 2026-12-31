@@ -63,28 +63,36 @@
   <div class="wrap nav">
     <a class="brand" href="../"><span class="brand-mark" aria-hidden="true"><img src="../assets/platforms-mark.svg" width="32" height="32" alt=""></span><span>Best Freelance Platforms</span></a>
     <nav aria-label="Primary">
-      <ul class="nav-links">
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav-links">Menu</button>
+      <ul class="nav-links" id="primary-nav-links">
         <li><a href="../">Home</a></li>
         <li><a href="../#guides">Guides</a></li>
+        <li><a href="../compare/">Compare</a></li>
+        <li><a href="../tools/">Tools</a></li>
         <li><a href="../about">About</a></li>
         <li><a href="../affiliate-disclosure">Disclosure</a></li>
         <li><a href="../privacy">Privacy</a></li>
       </ul>
     </nav>
   </div>
-  <div class="callout warn"><strong>Upwork Basic fee increase (re-checked Dec 31, 2026):</strong> Effective <strong>January 14, 2027</strong>, Upwork’s Client Marketplace Fee for new Basic-plan contracts increases to <strong>5% for ACH bank payments</strong> and <strong>7% for card and other payment methods</strong> (existing contracts keep their current rate). See <a href="upwork-fees-explained">Upwork fees explained</a>.</div>
 </header>
 <main id="main">
 <article class="page narrow">
   <p class="badge">Fees · Comparison</p>
   <h1>Upwork vs Fiverr fees for clients</h1>
   <p class="meta">Last checked: <strong>Dec 31, 2026</strong> (America/Denver) · Client-side only · Freelancer take-rates covered in sibling guides</p>
-  <div class="callout warn">
-    <strong>Upwork client fee: re-checked Nov 30, 2026.</strong> Upwork Help’s <a href="https://support.upwork.com/hc/en-us/articles/4660220468499-What-is-the-Client-Marketplace-Fee" rel="noopener">Client Marketplace Fee article</a> now says most Basic-plan clients pay <strong>5%</strong> by card or PayPal, that <strong>a 7.99% fee may apply instead depending on your location</strong>, and that eligible U.S. clients paying by bank account (ACH) pay <strong>3%</strong>. That matches the 5% on Upwork’s client pricing page, so the 5%-vs-“up to 7.99%” conflict we flagged on Nov 5 and Nov 9 is largely resolved: 7.99% is a location-based rate, not the default. <strong>Still unclear:</strong> Upwork doesn’t say which locations pay 7.99%, and one FAQ block on the pricing page still says “7.99% on Basic” without that caveat. Business Plus is <strong>10%</strong> (<strong>8%</strong> for eligible U.S. checking-account payers). The fee shown before you pay is authoritative.
+  <div class="callout answer">
+    <strong>Short answer.</strong> For clients, <strong>Fiverr</strong> charges <strong>5.5%</strong> of the purchase amount, plus <strong>$3.50</strong> on orders under <strong>$200</strong>. <strong>Upwork Basic</strong> is <strong>5%</strong> for most clients (eligible U.S. bank-account payers <strong>3%</strong>) through Jan 13, 2027; for new Basic-plan contracts from <strong>January 14, 2027</strong>, it is <strong>5% by ACH</strong> and <strong>7% by card and other methods</strong>. <strong>Upwork Business Plus</strong> is <strong>10%</strong> (<strong>8%</strong> for eligible U.S. checking-account payers). The fee shown before you pay is authoritative.
+  </div>
+  <div class="callout warn compact">
+    <strong>Scope.</strong> This page compares what <em>clients</em> pay in marketplace/service fees. Freelancer commissions (Fiverr ~20% / Upwork 0–15%) still shape the sticker price freelancers quote you — they are not free. Full breakdowns: <a href="upwork-fees-explained">Upwork fees</a>, <a href="fiverr-fees-explained">Fiverr fees</a>.
   </div>
 
-  <div class="callout warn">
-    <strong>Scope.</strong> This page compares what <em>clients</em> pay in marketplace/service fees. Freelancer commissions (Fiverr ~20% / Upwork 0–15%) still shape the sticker price freelancers quote you — they are not free. Full breakdowns: <a href="upwork-fees-explained">Upwork fees</a>, <a href="fiverr-fees-explained">Fiverr fees</a>.
+  
+
+    <div class="callout warn compact"><strong>Upwork Basic fee increase (re-checked Dec 31, 2026):</strong> Effective <strong>January 14, 2027</strong>, Upwork’s Client Marketplace Fee for new Basic-plan contracts increases to <strong>5% for ACH bank payments</strong> and <strong>7% for card and other payment methods</strong> (existing contracts keep their current rate). See <a href="upwork-fees-explained">Upwork fees explained</a>.</div>
+  <div class="callout warn compact">
+    <strong>Upwork client fee: re-checked Nov 30, 2026.</strong> Upwork Help’s <a href="https://support.upwork.com/hc/en-us/articles/4660220468499-What-is-the-Client-Marketplace-Fee" rel="noopener">Client Marketplace Fee article</a> now says most Basic-plan clients pay <strong>5%</strong> by card or PayPal, that <strong>a 7.99% fee may apply instead depending on your location</strong>, and that eligible U.S. clients paying by bank account (ACH) pay <strong>3%</strong>. That matches the 5% on Upwork’s client pricing page, so the 5%-vs-“up to 7.99%” conflict we flagged on Nov 5 and Nov 9 is largely resolved: 7.99% is a location-based rate, not the default. <strong>Still unclear:</strong> Upwork doesn’t say which locations pay 7.99%, and one FAQ block on the pricing page still says “7.99% on Basic” without that caveat. Business Plus is <strong>10%</strong> (<strong>8%</strong> for eligible U.S. checking-account payers). The fee shown before you pay is authoritative.
   </div>
 
   <h2>Headline client fees (sourced)</h2>
@@ -181,5 +189,6 @@
     </div>
   </div>
 </footer>
+<script defer src="../js/site.js"></script>
 </body>
 </html>

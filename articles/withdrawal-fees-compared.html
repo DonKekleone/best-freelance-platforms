@@ -95,9 +95,12 @@
   <div class="wrap nav">
     <a class="brand" href="../"><span class="brand-mark" aria-hidden="true"><img src="../assets/platforms-mark.svg" width="32" height="32" alt=""></span><span>Best Freelance Platforms</span></a>
     <nav aria-label="Primary">
-      <ul class="nav-links">
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav-links">Menu</button>
+      <ul class="nav-links" id="primary-nav-links">
         <li><a href="../">Home</a></li>
         <li><a href="../#guides">Guides</a></li>
+        <li><a href="../compare/">Compare</a></li>
+        <li><a href="../tools/">Tools</a></li>
         <li><a href="../about">About</a></li>
         <li><a href="../affiliate-disclosure">Disclosure</a></li>
         <li><a href="../privacy">Privacy</a></li>
@@ -110,10 +113,10 @@
   <p class="badge">Fees · Withdrawals</p>
   <h1>Freelance platform withdrawal fees compared</h1>
   <p class="meta">Last checked: <strong>Dec 31, 2026</strong> (America/Denver) · Official Help, fee and terms pages only · No affiliate links</p>
-  <div class="callout">
+  <div class="callout answer">
     <strong>Short version.</strong> Moving U.S. dollars to a U.S. bank is <strong>$0</strong> on most of the platforms below. Withdrawal costs show up with <strong>wires</strong> (Upwork <strong>$50</strong>, Freelancer.com <strong>$25</strong>, PeoplePerHour up to <strong>$29.99</strong>), with a <strong>non-U.S. tax address</strong> on Upwork’s U.S.-bank option (<strong>$2.99</strong>), and with <strong>currency conversion</strong> (PeoplePerHour 2.5%; PayPal and Payoneer add their own fees). These charges are separate from the platform’s commission.
   </div>
-  <div class="callout warn">
+  <div class="callout warn compact">
     <strong>Not published / conflicting (flagged).</strong> Upwork doesn’t publish its PayPal or Payoneer withdrawal fee in Help; it shows the amount in <em>Settings › Withdrawals</em>. Re-checked Dec 31, 2026: Fiverr’s two Help articles still disagree on Bank Transfer via Payoneer — the general withdrawal table lists $1 flat, while the Payoneer setup table lists $3 for local-currency bank transfers and $1 for USD wires. Guru’s wire fee is on a separate page we didn’t load. Your withdrawal screen is authoritative.
   </div>
 
@@ -203,5 +206,6 @@
     <p class="note">Updated Nov 30, 2026 (America/Denver).</p></div>
   </div>
 </footer>
+<script defer src="../js/site.js"></script>
 </body>
 </html>

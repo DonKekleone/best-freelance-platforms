@@ -71,9 +71,12 @@
   <div class="wrap nav">
     <a class="brand" href="../"><span class="brand-mark" aria-hidden="true"><img src="../assets/platforms-mark.svg" width="32" height="32" alt=""></span><span>Best Freelance Platforms</span></a>
     <nav aria-label="Primary">
-      <ul class="nav-links">
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav-links">Menu</button>
+      <ul class="nav-links" id="primary-nav-links">
         <li><a href="../">Home</a></li>
         <li><a href="../#guides">Guides</a></li>
+        <li><a href="../compare/">Compare</a></li>
+        <li><a href="../tools/">Tools</a></li>
         <li><a href="../about">About</a></li>
         <li><a href="../affiliate-disclosure">Disclosure</a></li>
         <li><a href="../privacy">Privacy</a></li>
@@ -86,12 +89,17 @@
   <p class="badge">Fees · Upwork</p>
   <h1>Upwork fees explained for clients and freelancers</h1>
   <p class="meta">Last checked: <strong>Dec 31, 2026</strong> (America/Denver) · Official Upwork Help · Not a quote or invoice</p>
-  <div class="callout warn">
-    <strong>Upwork client fee: re-checked Dec 31, 2026 (Jan 14, 2027 increase announced).</strong> Upwork Help’s <a href="https://support.upwork.com/hc/en-us/articles/4660220468499-What-is-the-Client-Marketplace-Fee" rel="noopener">Client Marketplace Fee article</a> now carries an official notice: <strong>effective January 14, 2027, the Client Marketplace Fee for new Basic-plan contracts increases to 5% for ACH bank payments and 7% for card and other payment methods</strong> (contracts started before Jan 14, 2027 keep their current fee). Through Jan 13, 2027, most Basic clients pay <strong>5%</strong> by card or PayPal, eligible U.S. ACH payers pay <strong>3%</strong>, and a <strong>7.99%</strong> location-based rate may apply in unlisted locations. <strong>Still conflicting on Upwork’s site:</strong> Upwork still does not list which locations pay 7.99%, and <a href="https://www.upwork.com/pricing" rel="noopener">upwork.com/pricing</a> still contains three separate FAQ variants (5%, 3%/5%, and 7.99% on Basic). Business Plus remains <strong>10%</strong> (<strong>8%</strong> for eligible U.S. checking-account payers). The fee shown before you pay is authoritative.
+  <div class="callout answer">
+    <strong>Short answer.</strong> Through <strong>Jan 13, 2027</strong>, most Upwork <strong>Basic</strong>-plan clients pay <strong>5%</strong> by card or PayPal, and eligible U.S. clients paying by bank account (ACH) pay <strong>3%</strong>; a <strong>7.99%</strong> location-based rate may apply in locations Upwork does not list. From <strong>January 14, 2027</strong>, new Basic-plan contracts pay <strong>5% for ACH bank payments</strong> and <strong>7% for card and other payment methods</strong>. <strong>Business Plus</strong> is <strong>10%</strong> (<strong>8%</strong> for eligible U.S. checking-account payers). Freelancers pay a separate service fee. The fee shown before you pay is authoritative.
+  </div>
+  <div class="callout warn compact">
+    <strong>Read this first.</strong> Upwork fees depend on client plan, billing method, geography, contract type, and the freelancer’s locked service-fee % for that contract. Connects, memberships, Contract Initiation Fees, withdrawal fees, FX, and taxes sit outside the headline %. Always re-check the offer / billing screen before you hire.
   </div>
 
-  <div class="callout warn">
-    <strong>Read this first.</strong> Upwork fees depend on client plan, billing method, geography, contract type, and the freelancer’s locked service-fee % for that contract. Connects, memberships, Contract Initiation Fees, withdrawal fees, FX, and taxes sit outside the headline %. Always re-check the offer / billing screen before you hire.
+  
+
+    <div class="callout warn compact">
+    <strong>Upwork client fee: re-checked Dec 31, 2026 (Jan 14, 2027 increase announced).</strong> Upwork Help’s <a href="https://support.upwork.com/hc/en-us/articles/4660220468499-What-is-the-Client-Marketplace-Fee" rel="noopener">Client Marketplace Fee article</a> now carries an official notice: <strong>effective January 14, 2027, the Client Marketplace Fee for new Basic-plan contracts increases to 5% for ACH bank payments and 7% for card and other payment methods</strong> (contracts started before Jan 14, 2027 keep their current fee). Through Jan 13, 2027, most Basic clients pay <strong>5%</strong> by card or PayPal, eligible U.S. ACH payers pay <strong>3%</strong>, and a <strong>7.99%</strong> location-based rate may apply in unlisted locations. <strong>Still conflicting on Upwork’s site:</strong> Upwork still does not list which locations pay 7.99%, and <a href="https://www.upwork.com/pricing" rel="noopener">upwork.com/pricing</a> still contains three separate FAQ variants (5%, 3%/5%, and 7.99% on Basic). Business Plus remains <strong>10%</strong> (<strong>8%</strong> for eligible U.S. checking-account payers). The fee shown before you pay is authoritative.
   </div>
 
   <h2>Client Marketplace Fee (Basic plan)</h2>
@@ -188,5 +196,6 @@
     </div>
   </div>
 </footer>
+<script defer src="../js/site.js"></script>
 </body>
 </html>
