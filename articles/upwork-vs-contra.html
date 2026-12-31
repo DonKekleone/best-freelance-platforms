@@ -79,9 +79,12 @@
   <div class="wrap nav">
     <a class="brand" href="../"><span class="brand-mark" aria-hidden="true"><img src="../assets/platforms-mark.svg" width="32" height="32" alt=""></span><span>Best Freelance Platforms</span></a>
     <nav aria-label="Primary">
-      <ul class="nav-links">
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav-links">Menu</button>
+      <ul class="nav-links" id="primary-nav-links">
         <li><a href="../">Home</a></li>
         <li><a href="../#guides">Guides</a></li>
+        <li><a href="../compare/">Compare</a></li>
+        <li><a href="../tools/">Tools</a></li>
         <li><a href="../about">About</a></li>
         <li><a href="../affiliate-disclosure">Disclosure</a></li>
         <li><a href="../privacy">Privacy</a></li>
@@ -94,11 +97,11 @@
   <p class="badge">Comparisons · Fees</p>
   <h1>Upwork vs Contra: marketplace fees vs commission-free</h1>
   <p class="meta">Last checked: <strong>Nov 30, 2026</strong> (America/Denver) · Different product shapes — not interchangeable</p>
-  <div class="callout">
+  <div class="callout answer">
     <strong>Short version.</strong> Upwork is an open marketplace with percentage client fees (Basic headline <strong>5%</strong> / Business Plus <strong>10%</strong> on the pricing page checked Nov 5, 2026) plus a freelancer-side service fee. Contra markets <strong>0% commission for Independents</strong>; clients on the Free plan pay a flat platform fee of <strong>$15</strong> (payments under $500) or <strong>$29</strong> ($500+) per Contra’s Fees overview — and processing fees still apply.
   </div>
 
-  <div class="callout warn">
+    <div class="callout warn compact">
     <strong>Upwork client fee: re-checked Nov 30, 2026.</strong> Upwork Help’s <a href="https://support.upwork.com/hc/en-us/articles/4660220468499-What-is-the-Client-Marketplace-Fee" rel="noopener">Client Marketplace Fee article</a> now says most Basic-plan clients pay <strong>5%</strong> by card or PayPal, that <strong>a 7.99% fee may apply instead depending on your location</strong>, and that eligible U.S. clients paying by bank account (ACH) pay <strong>3%</strong>. That matches the 5% on Upwork’s client pricing page, so the 5%-vs-“up to 7.99%” conflict we flagged on Nov 5 and Nov 9 is largely resolved: 7.99% is a location-based rate, not the default. <strong>Still unclear:</strong> Upwork doesn’t say which locations pay 7.99%, and one FAQ block on the pricing page still says “7.99% on Basic” without that caveat. Business Plus is <strong>10%</strong> (<strong>8%</strong> for eligible U.S. checking-account payers). The fee shown before you pay is authoritative.
   </div>
 
@@ -182,5 +185,6 @@
     </div>
   </div>
 </footer>
+<script defer src="../js/site.js"></script>
 </body>
 </html>
